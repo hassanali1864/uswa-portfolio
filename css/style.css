@@ -239,3 +239,4 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;opa
 .phone img{width:100%;height:100%;object-fit:cover;border-radius:15px;display:block}
 .phone.fit img{object-fit:contain;background:#F6EFE2}
 .phone::before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:26%;height:4px;border-radius:3px;background:#1b1512;z-index:1}
+.linkreel{display:block;position:relative;cursor:pointer}.linkreel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:14px}
