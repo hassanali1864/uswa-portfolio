@@ -1,0 +1,30 @@
+{
+ "trailingSlash": true,
+ "redirects": [
+  {
+   "source": "/work.html",
+   "destination": "/design/",
+   "permanent": false
+  },
+  {
+   "source": "/work",
+   "destination": "/design/",
+   "permanent": false
+  },
+  {
+   "source": "/about.html",
+   "destination": "/about/",
+   "permanent": false
+  },
+  {
+   "source": "/contact.html",
+   "destination": "/#contact",
+   "permanent": false
+  },
+  {
+   "source": "/contact",
+   "destination": "/#contact",
+   "permanent": false
+  }
+ ]
+}
