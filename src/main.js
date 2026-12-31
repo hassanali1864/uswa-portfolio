@@ -2,8 +2,8 @@ import { air } from "./air.js";
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], root = document.documentElement;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, hover = matchMedia("(hover: hover)").matches, saver = navigator.connection?.saveData, clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const { reels, sets } = JSON.parse($("#data").textContent), ease = "cubic-bezier(.16,1,.3,1)";
-const SKY = { home: { sun: [.62, 1.1, .34, .75], band: [.48, .18] }, design: { sun: [.72, 1.1, .4, .7], mist: [.8, .9, .82], band: [.35, .22] }, reels: { sun: [.5, 1.2, .2, 1.4], mist: [.72, .8, .78], band: [.34, .16] }, socials: { sun: [.95, 1.15, .5, .7], mist: [.66, .78, .82], band: [.72, .26] }, about: { sun: [.8, 1.2, .3, 1.2], mist: [.6, .45, .5], band: [.3, .12] } };
-if (!calm) $$(".air").forEach((c) => air(c, SKY[document.body.className.slice(2)]));
+const SKY = { home: { sun: [.7, 1.1, .02, 9], mist: [.5, .58, .74], band: [.3, .16] }, design: { sun: [.7, 1.1, .02, 9], mist: [.62, .72, .84], band: [.2, .14] }, reels: { sun: [.6, 1.2, .02, 9], mist: [.62, .5, .3], band: [.16, .12] }, socials: { sun: [.7, 1.1, .02, 9], mist: [.6, .64, .7], band: [.62, .2] }, lost: { sun: [.7, 1.1, .02, 9], mist: [.6, .62, .74], band: [.26, .18] } }, sky = SKY[document.body.className.slice(2)];
+if (!calm && sky) $$(".air").forEach((c) => air(c, sky));
 const lock = (on) => { if (on) { const s = innerWidth - root.clientWidth; root.style.overflow = "hidden"; root.style.paddingRight = s + "px"; } else root.style.overflow = root.style.paddingRight = ""; };
 
 /* menu */
